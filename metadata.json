@@ -1,0 +1,8 @@
+{
+  "name": "e2s Web Sampler",
+  "description": "A browser emulation of the Korg electribe sampler: load e2sSample.all sample libraries and .e2sallpat pattern files, play, edit, build custom sample banks, and export them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
